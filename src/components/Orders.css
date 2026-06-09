@@ -1,0 +1,47 @@
+.orders-container{
+  max-width:1000px;
+  margin:auto;
+  padding:20px;
+}
+
+.orders-title{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.order-card{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  background:white;
+  padding:20px;
+  margin-bottom:20px;
+  border-radius:12px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.order-card:hover{
+  transform:translateY(-3px);
+}
+
+.order-card img{
+  width:120px;
+  height:120px;
+  object-fit:contain;
+}
+
+.order-details{
+  flex:1;
+}
+
+.order-price{
+  color:#2563eb;
+  font-size:20px;
+  font-weight:bold;
+}
+
+.status{
+  color:green;
+  font-weight:bold;
+}
